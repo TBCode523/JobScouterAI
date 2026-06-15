@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+
+# Environment
+.env
+
+# Output
+output/
+logs/
+
+# Google credentials
+*.json
+
+# Resumes
+src/resumes/
+
+# Editor
+.idea/
+.vscode/
